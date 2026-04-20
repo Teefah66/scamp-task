@@ -1,0 +1,69 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+bidy{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16pt;
+    line-height: 1.5;
+}
+.container{
+    display: flex;
+    background-color: steelblue;
+    color: white;
+    text-decoration: none;
+    height: 50px;
+    padding: 10px;
+    justify-content: space-around;
+}
+.flex{
+    background-color: blue;
+    text-decoration: none;
+    padding: 5px;
+    width: auto;
+    border-radius: 5px;
+}
+.home a{
+    text-decoration: none;
+    color: white;
+    background-color: blue;
+    padding: 5px;
+    width: auto;
+    border-radius: 5px;
+}
+a:hover{
+    background-color: aquamarine;
+}
+.menu{
+    background-color: deepskyblue;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+.para{
+    width: 50%;
+}
+.group{
+    background-color: dodgerblue;
+    display: flex;
+    width: auto;
+    height: 400px;
+    justify-content: center;
+    justify-items: center;
+    padding-top: 5px;
+}
+.item{
+    background-color: lightseagreen;
+    height: 200px;
+    width: 200px;
+    margin: 5px;
+    padding: 8px;
+    border-radius: 5px;
+    text-align: center;
+    align-self: baseline;
+}
+.item p{
+    width: 100%;
+    text-align: justify;
+}
